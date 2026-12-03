@@ -5,7 +5,7 @@ A warm dimmed, dark Omarchy theme made to help you wind down before bed.
 
 ![Infrared Snooze](/preview.png)
 
-<sub>If you found this useful, a ⭐ helps others find it.</sub>
+<p align="center"><sub><i>If you found this useful, a ⭐ helps others find it.</i></sub></p>
 
 
 

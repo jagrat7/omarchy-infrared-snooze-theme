@@ -3,7 +3,7 @@
 A warm dimmed, dark Omarchy theme made to help you wind down before bed.
 
 
-![Infrared Snooze](/preview.png)
+![Infrared Snooze](preview.png)
 
 <p align="center"><sub><i>If you found this useful, a ⭐ helps others find it.</i></sub></p>
 
@@ -25,9 +25,7 @@ have the theme auto apply close to your bedtime.
 
 ## Install
 
-Currently (4.0.6) `omarchy theme install` drops every `.lua` file and the terminal configs, so
-you lose the Hyprland look and everything. Clone and
-link the repo instead.
+`omarchy theme install` skips `.lua` files in git-installed themes for safety, so you lose the Hyprland look, slow animations, custom Neovim theme and gum prompt colours. Clone and link the repo instead to get the full theme.
 
 ### Clone and link
 
@@ -40,7 +38,7 @@ omarchy theme set infrared-snooze
 Or use [theme-link](https://github.com/ministry-of-taste/theme-link)
 
 
-### Official way (skip till they fix it):
+### Official way (skips the Lua files)
 ```bash
 omarchy theme install https://github.com/jagrat7/omarchy-infrared-snooze-theme
 ```

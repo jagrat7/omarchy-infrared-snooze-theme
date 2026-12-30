@@ -2,13 +2,14 @@
   "type": "desktop",
   "title": "Infrared Snooze",
   "description": "Warm, dimmed dark Omarchy theme for winding down before bed. No blue tones, just reds and embers.",
-  "summary": "Dims your desktop before bed with [a sleepy video intro](film-strip@0), [five dark wallpapers](images@1.6) and [warm reds instead of blue](moon-stars).",
+  "summary": "Dims your desktop before bed with [a sleepy video intro](film-strip@0), [five dark wallpapers](images@4.2) and [warm reds instead of blue](moon-stars@11.2).",
   "tags": [
     "Omarchy",
     "Hyprland",
     "Lua"
   ],
-  "image": "preview.png",
+  "clip": "docs/clip.mp4",
+  "image": "docs/clip.webp",
   "images": [
     "preview.png",
     "docs/nvim.png",
